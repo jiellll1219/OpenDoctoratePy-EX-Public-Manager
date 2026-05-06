@@ -9,3 +9,8 @@ Ark数据管理器，没有源代码，只有应用，当前处于Preview阶段�
 # 禁止任何倒卖行为，禁止任何直接或间接的盈利性使用和分发，禁止任何设立门槛的使用或分发行为
 
 如何接入你的服务端？参考 [这里](https://jiellll1219.pages.dev/post/4/)
+
+添加了一份flutter版本的DayNightSwitch组件，效果如下
+
+![白天](./img/day.jpg)
+![夜晚](./img/night.jpg)
